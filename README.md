@@ -126,10 +126,15 @@
 
 Interested in knowing more about my education, technical skills, internships, and projects?
 
-[![View Resume](https://img.shields.io/badge/View_My_Resume-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Harsh_Kumar_Resume.pdf)
+<p align="center">
+  <a href="https://drive.google.com/file/d/12jiJrPYdPH8DAzrfO85zYGl3wga6rxja/view?usp=sharing" target="_blank">
+    <img src="https://img.shields.io/badge/View_My_Resume-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View Resume"/>
+  </a>
 
-[![Download Resume](https://img.shields.io/badge/Download_Resume-PDF-blue?style=for-the-badge&logo=googledrive&logoColor=white)](./Harsh_Kumar_Resume.pdf)
-
+  <a href="https://drive.google.com/uc?export=download&id=12jiJrPYdPH8DAzrfO85zYGl3wga6rxja" target="_blank">
+    <img src="https://img.shields.io/badge/Download_My_Resume-PDF-blue?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download Resume"/>
+  </a>
+</p>
 ---
 
 ## 📊 GitHub Statistics
