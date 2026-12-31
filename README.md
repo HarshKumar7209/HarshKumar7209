@@ -120,7 +120,6 @@
 
 [![View Certificate](https://img.shields.io/badge/View-Certificate-blue?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1lU_d0v4TQkvrrm4wsQthhCkocFbjl65P/view?usp=sharing)
 
----
 
 ## 📄 My Resume
 
@@ -135,8 +134,6 @@ Interested in knowing more about my education, technical skills, internships, an
     <img src="https://img.shields.io/badge/Download_My_Resume-PDF-blue?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download Resume"/>
   </a>
 </p>
----
-
 ## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.shion.dev/api?username=HarshKumar7209&theme=dark&hide_border=false&include_all_commits=true&count_private=false)
