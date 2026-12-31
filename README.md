@@ -118,7 +118,7 @@
 - **Completion Date:** May 16, 2026
 - **Skills:** Machine Learning, Azure AI Studio, Generative AI.
 
-[![View Certificate](https://drive.google.com/file/d/1lU_d0v4TQkvrrm4wsQthhCkocFbjl65P/view?usp=drive_link)
+[![View Certificate](https://img.shields.io/badge/View-Certificate-blue?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1lU_d0v4TQkvrrm4wsQthhCkocFbjl65P/view?usp=sharing)
 
 ---
 
